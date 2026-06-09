@@ -1,0 +1,44 @@
+# ── Datos reales — NUNCA subir al repositorio ────────────────────────────────
+datos_empresa.csv
+datos_anonimizados.csv
+
+# ── Ficheros generados por el pipeline — se regeneran ejecutando el notebook ─
+df_ratios.csv
+df_forecast.csv
+df_anomalias.csv
+df_clusters.csv
+df_scoring_final.csv
+
+# ── Dataset UCI — se descarga automaticamente en la celda 41 ─────────────────
+polish_bankruptcy_1year.csv
+polish_bankruptcy.zip
+*.arff
+
+# ── Clave de cifrado — NUNCA subir al repositorio ────────────────────────────
+clave_privada.enc
+*.enc
+
+# ── Exportaciones HTML — ficheros de presentacion locales ────────────────────
+Analisis_Financiero_Completo_*.html
+
+# ── Entorno virtual Python ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Sistema operativo ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
